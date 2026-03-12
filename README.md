@@ -1,101 +1,142 @@
 <h1 align="center">Hi 👋, I'm Luiz Bortoluzzi</h1>
-<h3 align="center">Senior Software Engineer | Systems Architecture | Full-Stack</h3>
 
 <p align="center">
-Building scalable systems • Modernizing legacy platforms • Designing clean architectures
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Senior+Software+Engineer;Backend+Systems+%E2%80%A2+Architecture+%E2%80%A2+Full-Stack;Modernizing+legacy+platforms+into+scalable+systems;Building+reliable+software+for+real-world+environments" alt="Typing SVG" />
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=luizbortoluzzi&color=blue&style=flat-square"/>
+  <b>Systems Architecture</b> • <b>Backend Engineering</b> • <b>Full-Stack Platforms</b>
+</p>
+
+<p align="center">
+  I like systems that are simple, observable and built to last.
+  <br/>
+  Engineering for me is not about hype — it's about reliability, clarity and long-term thinking.
+</p>
+
+<p align="center">
+  <a href="https://github.com/luizbortoluzzi">
+    <img src="https://komarev.com/ghpvc/?username=luizbortoluzzi&color=3b82f6&style=for-the-badge" />
+  </a>
+  <a href="https://linkedin.com/in/luizbortoluzzi">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:luizbortoluzzi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  ⚙️ Systems • 🧠 Architecture • 🜁 Curiosity
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Senior Software Engineer with 10+ years of experience** building and modernizing complex production systems across financial services, geospatial platforms and enterprise environments.
+I'm a software engineer focused on **systems that run in the real world** — financial platforms, environmental monitoring systems and enterprise infrastructure.
 
-Most recently I worked on enterprise banking platforms used by **450+ financial institutions in the United States**, contributing to backend services, infrastructure automation and large-scale system modernization.
+Over the last decade, I've worked on **modernizing legacy systems**, designing backend architectures and building software that needs to be **reliable, maintainable and scalable over time**.
 
-My work focuses on **system architecture, legacy modernization and full-stack platform development** using technologies like **TypeScript, Node.js/NestJS, React, GraphQL and Python**.
+Most recently, I contributed to enterprise banking platforms used by **450+ financial institutions in the United States**, working on backend services, infrastructure automation and large-scale modernization efforts.
 
-I also run a small **software consultancy** where I design and build scalable systems with a focus on **clean architecture, containerized infrastructure and maintainable engineering practices**.
+I also run a small **software consultancy**, helping evolve platforms into cleaner architectures using **TypeScript, Node.js, Python, Docker and maintainable engineering practices**.
 
-More recently I've been expanding my work into **AI-driven workflows**, exploring **LLM integrations, RAG pipelines and intelligent automation** as part of my postgraduate studies in Artificial Intelligence.
+More recently, I've been exploring **AI-assisted engineering workflows**, including **LLM integrations, RAG pipelines and intelligent automation** as part of my postgraduate studies in Artificial Intelligence.
 
 ---
 
-# 🚀 Highlighted Projects
+## 🧩 Engineering Philosophy
+
+- Prefer **simple systems over clever systems**
+- Good architecture should **reduce complexity, not increase it**
+- Code should be **understandable months or years later**
+- Infrastructure should be **reproducible, observable and boring in production**
+- Technology choices should be guided by **context, trade-offs and longevity**
+
+---
+
+## 🚀 Highlighted Project
 
 ### Environmental Monitoring Platform (ISAM)
 
-Architectural redesign and modernization of an environmental monitoring system used by hydroelectric companies to comply with environmental regulations.  
-The project replaced a legacy PHP monolith with a modern stack using **NestJS, React, GraphQL, Docker and PostgreSQL/PostGIS**.
+Architectural redesign and modernization of a legacy environmental monitoring system used by hydroelectric companies to comply with environmental regulations.
+
+The original platform was a long-lived **PHP monolith** with significant technical debt.  
+The modernization introduced a new architecture based on:
+
+- **NestJS + TypeScript backend**
+- **React + Vite frontend**
+- **GraphQL API**
+- **Dockerized infrastructure**
+- **PostgreSQL + PostGIS**
+- **CI/CD with GitHub Actions**
+
+The goal was not only to rewrite code, but to **eliminate technical debt, improve maintainability and enable long-term scalability**.
 
 ---
 
-# 🧠 Engineering Interests
+## 🧠 Engineering Interests
 
-• System architecture & distributed systems  
-• Legacy system modernization  
-• Backend and data infrastructure  
-• Developer platforms and internal tooling  
-• AI-assisted workflows and automation  
-
----
-
-# 🛠️ Core Tech Stack
-
-### Backend
-
-![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Nest](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite)
-![Material UI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui)
-
-### Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![PostGIS](https://img.shields.io/badge/PostGIS-2F6B3A?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-
-### Infrastructure & DevOps
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions)
-![NGINX](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx)
-
-### Emerging Tech
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLM_Workflows-000000?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-222222?style=for-the-badge)
+- System architecture & distributed systems
+- Legacy system modernization
+- Backend and data infrastructure
+- Developer platforms and internal tooling
+- AI-assisted workflows and automation
+- Practical software design with real-world constraints
 
 ---
 
-# 📈 Activity Graph
+# 🧰 Tech Stack
+
+| Domain | Technologies |
+|------|-------------|
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,ts,nest,python,java,go,graphql,express,django,fastapi" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,js,html,css,materialui,redux,tailwind" /> |
+| **Databases & Data** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,elasticsearch" /> |
+| **Infrastructure & DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,githubactions,gitlab,bash,ubuntu,prometheus,grafana,terraform" /> |
+| **Testing & Quality** | <img src="https://skillicons.dev/icons?i=jest,cypress,selenium,pytest" /> |
+| **Developer Tooling** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,yarn,npm,webpack,regex" /> |
+| **Cloud & Platforms** | <img src="https://skillicons.dev/icons?i=aws,gcp" /> |
+| **AI / Emerging Tech** | <img src="https://skillicons.dev/icons?i=python" /> LLM integrations • RAG pipelines • AI workflows |
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=luizbortoluzzi&theme=tokyo-night"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=luizbortoluzzi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luizbortoluzzi&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-# 🌎 Connect with me
+## 📈 Activity Graph
 
 <p align="center">
-<a href="https://linkedin.com/in/luizbortoluzzi">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
-</a>
-<a href="mailto:luizbortoluzzi@gmail.com">
-<img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail">
-</a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luizbortoluzzi&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🌱 Open Source & Current Focus
+
+I'm currently interested in contributing to open-source projects related to:
+
+- AI agent frameworks
+- Developer tooling
+- Backend infrastructure
+- Internal platforms
+- Practical automation for engineering workflows
+
+---
+
+## 🌎 Connect with Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/luizbortoluzzi">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:luizbortoluzzi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
