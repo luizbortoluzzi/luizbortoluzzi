@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Legacy modernizer. Luiz Bortoluzzi, software architect, full stack engineer and founder.">
+<img src="./assets/hero.svg" width="100%" alt="Luiz Bortoluzzi, software engineer. Systems architecture, full stack, founder of Bytesix.">
 
 <p align="center">
 <a href="#selected-work"><img src="./assets/nav-work.svg" width="24%" alt="Work"></a>
